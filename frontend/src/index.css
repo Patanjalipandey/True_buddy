@@ -1,0 +1,10 @@
+
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* tailwindcss layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-gray-800 font-sans;
+}
