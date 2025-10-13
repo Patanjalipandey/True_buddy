@@ -6,7 +6,7 @@ const Hero = () => {
     <section className="h-screen bg-[url('https://d12aarmt01l54a.cloudfront.net/cms/images/Media-20240405105814/1200-630.png')] bg-cover bg-center flex items-center mb-2">
       <div className="container mx-auto px-6 md:px-12 text-white">
         <motion.h1
-          className="text-4xl md:text-6xl font-bold mb-4"
+          className="text-4xl md:text-6xl font-bold mb-4 z-10"
           initial={{ opacity: 0, y: -50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
